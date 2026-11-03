@@ -1,0 +1,8 @@
+<script
+   type="module"
+   src=""
+   ></script>
+   <script
+    nomodule
+    src=""
+   ></script>
