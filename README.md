@@ -1,4 +1,4 @@
-<h1 align="Um mago nunca se atrasa!"> NLW #10 Copa </h1>
+<h1 align="center">Um mago nunca se atrasa!</h1>
 
 <p align="center">
 E nem se adianta, ele apenas não vai.
