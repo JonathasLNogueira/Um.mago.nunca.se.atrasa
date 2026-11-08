@@ -17,7 +17,7 @@ E nem se adianta, ele apenas não vai.
 
 <br>
 
-<p align="Um dia, eu ainda mudarei, eu só não sei se viverei para ver">
+<p align="center">Um dia, eu ainda mudarei, eu só não sei se viverei para ver
   <img alt="calendario da copa" src=".github/preview.jpg" width="100%">
 </p>
 
