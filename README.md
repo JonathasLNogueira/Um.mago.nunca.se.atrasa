@@ -1,7 +1,6 @@
 <h1 align="center">Um mago nunca se atrasa!</h1>
 
 <p align="center">
-E nem se adianta, ele apenas não vai.
 </p>
 
 <p align="center">
@@ -17,8 +16,8 @@ E nem se adianta, ele apenas não vai.
 
 <br>
 
-<p align="center">Um dia, eu ainda mudarei, eu só não sei se viverei para ver
-  <img alt="calendario da copa" src=".github/preview.jpg" width="100%">
+<p align="center">
+  <img alt=".assets/projeto DevLinks" src=".github/preview.jpg" width="100%">
 </p>
 
 ## 🚀 Tecnologias
