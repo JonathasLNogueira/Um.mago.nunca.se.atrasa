@@ -1,6 +1,7 @@
 <h1 align="center">Um mago nunca se atrasa!</h1>
 
 <p align="center">
+Estou apenas a testar meus conhecimentos adquiridos pela majestosa Rocketseat, curso exclusivo e gratuito de programação. Um encantado dia para você que está lendo!
 </p>
 
 <p align="center">
@@ -17,7 +18,7 @@
 <br>
 
 <p align="center">
-  <img alt="" src=".github/assets/Cover.jpg" width="100%">
+  <img alt="projeto DevLinks" src=".github/preview.jpg" width="100%">
 </p>
 
 ## 🚀 Tecnologias
