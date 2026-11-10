@@ -17,7 +17,7 @@
 <br>
 
 <p align="center">
-  <img alt="Cover" src=".assets/Cover.jpg" width="100%">
+  <img alt="Rocketseat" src=".assets/Cover.jpg" width="100%">
 </p>
 
 ## 🚀 Tecnologias
