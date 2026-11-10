@@ -17,14 +17,14 @@
 <br>
 
 <p align="center">
-  <img alt="Rocketseat" src=".assets/Cover.jpg" width="100%">
+  <img alt="" src=".github/assets/Cover.jpg" width="100%">
 </p>
 
 ## 🚀 Tecnologias
 
 Esse projeto foi desenvolvido com as seguintes tecnologias:
 
-- HTML e CSS
+- HTML e CSsS
 - JavaScript
 - Git e Github
 - Figma
