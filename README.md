@@ -36,7 +36,7 @@ Isso é nada mais que um agregador de links para visitas online, pequeno mancebo
 
 ## 🔖 Layout
 
-Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figma.com/file/J1Z33MISC22YZB8wfxiIns/NLW-Copa-Explorer/duplicate). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+Você pode visualizar o layout do projeto através [DESSE LINK](https://github.com/JonathasLNogueira/Um.mago.nunca.se.atrasa/blob/main/.github/preview.jpg). É necessário ter conta no [Github](https://github.com) para acessá-lo.
 
 ## :memo: Licença
 
