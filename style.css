@@ -26,6 +26,7 @@
 
 body {
   background: url(./Fotos/wp11097593.jpg) no-repeat top center/cover;
+  height: 100vh;
 }
 
 body * {
@@ -155,4 +156,14 @@ footer {
   padding: 24px 0;
   text-align: center;
   font-size: 14px;
+}
+
+@media (min-width: 700px) {
+  :root {
+    --bg-url: url(./Fotos/wp11097593.jpg);
+  }
+
+  .light {
+    --bg-url: url(./Fotos/wp11097593.jpg)
+  }
 }
