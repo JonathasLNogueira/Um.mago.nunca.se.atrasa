@@ -26,7 +26,7 @@
 
 body {
   background: url(./Fotos/wp11097593.jpg) no-repeat top center/cover;
-  height: 100vh;
+  height: 150vh;
 }
 
 body * {
@@ -113,7 +113,7 @@ ul li a{
 
   background: rgba(236, 143, 86, 0.267);
   border: 1px solid rgba(239, 236, 236, 0.372);
-  border-radius: 8px;
+  border-radius: 7px;
 
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
@@ -158,7 +158,7 @@ footer {
   font-size: 14px;
 }
 
-@media (min-width: 700px) {
+@media (min-width: 600px) {
   :root {
     --bg-url: url(./Fotos/wp11097593.jpg);
   }
