@@ -1,6 +1,6 @@
-<h1 align="center"></h1>
+<h1 align="center">Um mago nunca se atrasa!</h1>
 
-<p align="center"></p>
+<p align="center">Nem se adianta, ele chega exatamente quando pretende chegar.</p>
 
 <p align="center">
   <a href="#"></a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
