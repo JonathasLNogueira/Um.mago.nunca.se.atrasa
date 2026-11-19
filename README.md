@@ -6,10 +6,10 @@ ele chega exatamente quando pretende chegar.
 </p>
 
 <p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#memo-licença">Licença</a>
+  <a href="">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="">Licença</a>
 </p>
 
 <p align="center">
@@ -22,26 +22,17 @@ ele chega exatamente quando pretende chegar.
   <img alt="projeto DevLinks" src=".github/preview.jpg" width="100%">
 </p>
 
-## 🚀 Tecnologias
+## 
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
 
-- HTML e CSsS
-- JavaScript
-- Git e Github
-- Figma
 
-## 💻 Projeto
+## 
 
-Isso é nada mais que um agregador de links para visitas online, pequeno mancebo :]
 
-## 🔖 Layout
 
-Você pode visualizar o layout do projeto através [DESSE LINK](https://github.com/JonathasLNogueira/Um.mago.nunca.se.atrasa/blob/main/.github/preview.jpg). É necessário ter conta no [Github](https://github.com) para acessá-lo.
+##
 
-## :memo: Licença
-
-Esse projeto está sob a licença MIT.
+## 
 
 ---
 
