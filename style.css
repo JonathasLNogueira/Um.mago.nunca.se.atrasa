@@ -94,7 +94,7 @@ body * {
   background: var(--surface-color);
   border: 1px solid var(--stroke-color);
   backdrop-filter: blur(4px);
-  --webkit-backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
   border-radius: 9999px;
 }
 
@@ -116,8 +116,8 @@ ul li a{
 
   padding: 16px 24px;
 
-  background: #5e5d6c3b;
-  border: 1px solid rgba(222, 222, 224, 0.582);
+  background: var(--surface-color);
+  border: 1px solid var(--stroke-color);
   border-radius: 7px;
 
   backdrop-filter: blur(4px);
@@ -130,8 +130,8 @@ ul li a{
 }
 
 ul li a:hover {
-  background: rgba(33, 32, 33, 0.459);
-  border: 1.5px solid rgb(232, 228, 237);
+  background: var(--surface-color-hover);
+  border: 1.5px solid var(--stroke-color);
 }
 
 #social-links {
