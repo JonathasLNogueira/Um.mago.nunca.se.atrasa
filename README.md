@@ -1,7 +1,7 @@
 <h1 align="center">Um mago nunca se atrasa!</h1>
 
-<p align="center">Nem se adianta, Frodo Bolseiro
-Ele chega exatamente quando pretende chegar.
+<p align="center">Nem se adianta, Frodo Bolseiro,
+ele chega exatamente quando pretende chegar.
 - Gandalf Rei da Quebrada dos Magos
 </p>
 
