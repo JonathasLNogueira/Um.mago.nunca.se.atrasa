@@ -22,6 +22,7 @@ ele chega exatamente quando pretende chegar.
   <img alt="projeto DevLinks" src=".github/preview.jpg" width="100%">
 </p>
 
+
 ---
 
 Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
