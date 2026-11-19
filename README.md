@@ -1,7 +1,7 @@
 <h1 align="center">Um mago nunca se atrasa!</h1>
 
 <p align="center">
-Estou apenas a testar meus conhecimentos adquiridos pela majestosa Rocketseat, curso exclusivo e gratuito de programação. Um encantado dia para você que está lendo!
+
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@ Estou apenas a testar meus conhecimentos adquiridos pela majestosa Rocketseat, c
 </p>
 
 <p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=MIT&color=49AA26&labelColor=000000">
+  <img alt="License" src="./Fotos/d2b22d5a7f025e09898ad600bdb61722.jpg"
 </p>
 
 <br>
