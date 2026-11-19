@@ -129,6 +129,11 @@ ul li a{
   transition: background 0.2s;
 }
 
+/*ul li a:hover {
+  background: var(--surface-color-hover);
+  border: 1.5px solid var(--stroke-color);
+}*/
+
 ul li a:hover {
   background: var(--surface-color-hover);
   border: 1.5px solid var(--stroke-color);
