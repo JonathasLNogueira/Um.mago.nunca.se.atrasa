@@ -1,0 +1,12 @@
+- [] não determinística; probabilística;
+- [] contexto
+- [] LLM: Large Language Model
+- [] autocomplete
+- [] active recall
+- [] explicações
+  - [] cuidados: nem sempre tudo é verdade
+  - [] alucinação
+- [] agentes: Agente, Ask (tirar dúvidas, pensar junto, ter ideias, explicar...)
+- [] Planejar então gerar (Plan)
+- [] Gerar então explicar (Agent)
+- [] Motivação com micro vitórias

@@ -23,7 +23,21 @@
     <span></span>
    </div>
 
-   <ul><li><a href="#">Endereço externo nº 1</a></li>
+  <div id="search-area">
+   <form id="search-form" role="search">
+    <label class="visually-hidden" for="search-input">Pesquisar</label>
+    <div id="search-controls">
+    <input id="search-input" name="query" type="search" placeholder="Digite uma pesquisa" autocomplete="off" aria-controls="search-history">
+    <button id="search-submit" type="submit">Pesquisar</button>
+    </div>
+   </form>
+   <section id="search-history-section" aria-label="Pesquisas recentes" hidden>
+    <h2>Pesquisas recentes</h2>
+    <ul id="search-history" aria-live="polite"></ul>
+   </section>
+  </div>
+
+  <ul id="links-list"><li><a href="#">Endereço externo nº 1</a></li>
     
     <li><a href="#">Endereço externo nº 2</a></li>
     
