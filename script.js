@@ -93,9 +93,9 @@ function toggleMode() {
    const img = document.querySelector ("#profile img")
 
    if(html.classList.contains('light')) {
-    img.setAttribute('src', './Fotos/Roxin.png')
+    img.setAttribute('src', './Fotos/K-boom.jpg')
 
    } else {
-    img.setAttribute('src', './Fotos/Amarelão.png')
+    img.setAttribute('src', './Fotos/Shhh.jpg')
    }
 }
