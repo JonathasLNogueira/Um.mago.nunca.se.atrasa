@@ -10,3 +10,4 @@
 - [] Planejar então gerar (Plan)
 - [] Gerar então explicar (Agent)
 - [] Motivação com micro vitórias
+- [] Tree of Thoughts: árvore de pensamento
