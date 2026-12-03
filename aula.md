@@ -14,3 +14,4 @@
 - [] Documentação
 - [] PARE: Pergunte, Anote, Revise, Explique, PARE
 - [] Reescreva!
+- [] Entender, Escrever, Resolver
