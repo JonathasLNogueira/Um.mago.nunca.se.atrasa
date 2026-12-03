@@ -11,3 +11,5 @@
 - [] Gerar então explicar (Agent)
 - [] Motivação com micro vitórias
 - [] Tree of Thoughts: árvore de pensamento
+- [] Documentação
+- [] PARE: Pergunte, Anote, Revise, Explique, PARE
