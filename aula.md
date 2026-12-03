@@ -13,3 +13,4 @@
 - [] Tree of Thoughts: árvore de pensamento
 - [] Documentação
 - [] PARE: Pergunte, Anote, Revise, Explique, PARE
+- [] Reescreva!
