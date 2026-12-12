@@ -24,4 +24,4 @@ ele chega exatamente quando pretende chegar.
 
 ---
 
-Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
+Feito com ♥ by Jonathas Lopes, com a ajuda dos cursos Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
