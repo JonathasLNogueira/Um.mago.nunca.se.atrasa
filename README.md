@@ -2,7 +2,7 @@
 
 <p align="center">Nem se adianta, Frodo Bolseiro,
 ele chega exatamente quando pretende chegar.
-- Gandalf Rei da Quebrada dos Magos
+- Gandalf, o Cinzento
 </p>
 
 <p align="center">
