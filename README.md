@@ -17,4 +17,4 @@ interesse de seu autor.
 
 ---
 
-Feito com ♥ by Jonathas Lopes, com ajuda dos cursos Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
+Feito com ♥ por mim, com ajuda dos cursos Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
