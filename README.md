@@ -1,15 +1,8 @@
 <h1 align="center">Um mago nunca se atrasa!</h1>
 
-<p align="center">Nem se adianta, Frodo Bolseiro,
-ele chega exatamente quando pretende chegar.
-- Gandalf, o Cinzento
-</p>
-
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#memo-licença">Licença</a>
+<p align="center">Projeto de página inicial de Jonathas Lopes Nogueira,
+com inspiração na franquia O Senhor dos Anéis e O Hobbit, de muito
+interesse de seu autor.
 </p>
 
 <p align="center">

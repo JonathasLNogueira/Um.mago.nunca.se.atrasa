@@ -56,6 +56,12 @@ body * {
   margin-top: 8px;
 }
 
+#description {
+  font-size: 14px;
+  line-height: 18px;
+  margin-top: 8px;
+}
+
 #switch {
   position: relative;
   width: 64px;
