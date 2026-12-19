@@ -15,7 +15,7 @@
 }
 
 .light {
-  --text-color: black;
+  --text-color: rgb(6, 6, 6);
   --bg-url: url(./Fotos/Sociedade\ do\ Anel.jpg);
   --stroke-color: rgba(0, 0, 0, 0.5);
   --surface-color: rgba(0, 0, 0, 0.05);
