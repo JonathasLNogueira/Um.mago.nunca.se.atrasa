@@ -1,8 +1,7 @@
 <h1 align="center">Um mago nunca se atrasa!</h1>
 
-<p align="center">Projeto de homepage de Jonathas Lopes Nogueira,
-com inspiração na franquia O Senhor dos Anéis e O Hobbit, de muito
-interesse de seu autor.
+<p align="center">Homepage desenvolvida por Jonathas Lopes Nogueira, inspirada nas obras
+  O Senhor dos Anéis e O Hobbit.
 </p>
 
 <p align="center">
